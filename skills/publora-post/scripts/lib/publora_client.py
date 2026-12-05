@@ -7,9 +7,7 @@ Wraps the Publora API endpoints most relevant to LinkedIn engagement:
 - DELETE /linkedin-comments
 
 API reference:
-  /home/sbulaev/p/publora.com/publora-api-docs/docs/endpoints/linkedin-comments.md
-  /home/sbulaev/p/publora.com/publora-api-docs/docs/endpoints/linkedin-reactions.md
-  /home/sbulaev/p/publora.com/publora-api-docs/docs/endpoints/create-post.md
+  https://docs.publora.com (endpoints: linkedin-comments, linkedin-reactions, create-post)
 
 Auth header: x-publora-key: sk_...
 
@@ -62,7 +60,7 @@ class PubloraClient:
         Args:
             post_urn: urn:li:activity:... | urn:li:ugcPost:... | urn:li:share:...
             message: up to 1,250 chars; supports @{urn:li:person:ID|Name} mentions
-            platform_id: e.g. "linkedin-fToLopAkEI"
+            platform_id: e.g. "linkedin-xxxxxxxxxx"
             parent_comment: urn:li:comment:(POST_URN,COMMENT_ID) for replies.
                 Note: LinkedIn flattens replies to 2 levels; to reply to a reply,
                 use the TOP-level comment URN here, not the reply URN.
